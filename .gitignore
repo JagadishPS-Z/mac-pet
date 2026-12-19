@@ -1,0 +1,20 @@
+# Swift Package Manager build artifacts
+.build/
+.swiftpm/
+Packages/
+
+# Built app bundle
+dist/
+*.app/
+*.dSYM.zip
+*.dSYM
+
+# Xcode user files
+xcuserdata/
+*.xcworkspace/
+DerivedData/
+
+# macOS metadata
+.DS_Store
+*.swp
+*~
